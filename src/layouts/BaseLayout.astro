@@ -28,6 +28,13 @@ const baseUrl = import.meta.env.BASE_URL.replace(/\/$/u, '');
 		<meta content={Astro.generator} name='generator' />
 		<meta content='#0d1117' name='theme-color' />
 		<meta content={title} property='og:title' />
+		<meta content={`${siteUrl}/images/og-image.png`} property='og:image' />
+		<meta content='1200' property='og:image:width' />
+		<meta content='630' property='og:image:height' />
+		<meta
+			content='Johannes Hoersch — Senior Front-End Developer'
+			property='og:image:alt'
+		/>
 		<meta content={description} name='description' />
 		<meta content={keywords.join(', ')} name='keywords' />
 		<meta content={description} property='og:description' />
@@ -36,9 +43,10 @@ const baseUrl = import.meta.env.BASE_URL.replace(/\/$/u, '');
 		<meta content={siteName} property='og:site_name' />
 		<link href={siteUrl} rel='canonical' />
 		<meta content='en_US' property='og:locale' />
-		<meta content='summary' name='twitter:card' />
+		<meta content='summary_large_image' name='twitter:card' />
 		<meta content={title} name='twitter:title' />
 		<meta content={description} name='twitter:description' />
+		<meta content={`${siteUrl}/images/og-image.png`} name='twitter:image' />
 		<link href={`${baseUrl}/sitemap-index.xml`} rel='sitemap' />
 		<link href={`${baseUrl}/favicon.ico`} rel='icon' type='image/x-icon' />
 		<link
@@ -58,7 +66,11 @@ const baseUrl = import.meta.env.BASE_URL.replace(/\/$/u, '');
 			sizes='16x16'
 			type='image/png'
 		/>
-		<script is:inline set:html={jsonLd} type='application/ld+json' />
+		<script
+			is:inline
+			set:html={JSON.stringify(jsonLd)}
+			type='application/ld+json'
+		/>
 	</head>
 	<body class='m-0 font-[var(--font-montserrat)] antialiased'>
 		<slot />

@@ -33,16 +33,16 @@ const customRules = [
 		'body-2xs',
 		{
 			'font-family': 'var(--font-montserrat)',
-			'font-size': '0.75rem',
+			'font-size': 'var(--fluid-2xs)',
 			'font-weight': '700',
-			'line-height': '1.25rem',
+			'line-height': '1.65',
 		},
 	],
 	[
 		'body-md',
 		{
 			'font-family': 'var(--font-montserrat)',
-			'font-size': '1rem',
+			'font-size': 'var(--fluid-md)',
 			'font-weight': '500',
 			'line-height': '1.2',
 		},
@@ -51,18 +51,18 @@ const customRules = [
 		'body-sm',
 		{
 			'font-family': 'var(--font-montserrat)',
-			'font-size': '1rem',
+			'font-size': 'var(--fluid-sm)',
 			'font-weight': '400',
-			'line-height': '1.5rem',
+			'line-height': '1.5',
 		},
 	],
 	[
 		'body-xs',
 		{
 			'font-family': 'var(--font-montserrat)',
-			'font-size': '0.875rem',
+			'font-size': 'var(--fluid-xs)',
 			'font-weight': '700',
-			'line-height': '1.5rem',
+			'line-height': '1.7',
 		},
 	],
 	[
@@ -80,7 +80,7 @@ const customRules = [
 		'titles-4xl',
 		{
 			'font-family': 'var(--font-montserrat)',
-			'font-size': 'clamp(2.25rem, 1.82rem + 1.82vw, 3rem)',
+			'font-size': 'var(--fluid-4xl)',
 			'font-weight': '800',
 			'line-height': '1.1',
 		},
@@ -89,18 +89,18 @@ const customRules = [
 		'titles-lg',
 		{
 			'font-family': 'var(--font-montserrat)',
-			'font-size': '0.875rem',
+			'font-size': 'var(--fluid-lg)',
 			'font-weight': '400',
-			'line-height': '1.25rem',
+			'line-height': '1.4',
 		},
 	],
 	[
 		'titles-xl',
 		{
 			'font-family': 'var(--font-montserrat)',
-			'font-size': 'clamp(1.125rem, 1.05rem + 0.3vw, 1.25rem)',
+			'font-size': 'var(--fluid-xl)',
 			'font-weight': '700',
-			'line-height': '1.5rem',
+			'line-height': '1.3',
 		},
 	],
 ] satisfies [string, PropertiesHyphen][];

@@ -18,7 +18,7 @@ Live site: **[johannsis.github.io/portfolio-astro](https://johannsis.github.io/p
 
 ## Requirements
 
-- Node.js `>=24.0.0`
+- Node.js `>=26.13.0`
 - Bun `^1.3.10`
 
 ## Getting Started

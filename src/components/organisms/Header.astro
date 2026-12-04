@@ -6,7 +6,7 @@ import { userData } from '@jh/data/user';
 const { job, location, motto, name } = userData;
 ---
 
-<header class='mb-20 flex min-h-60 flex-col gap-6 lg:fixed lg:mb-0 lg:max-h-dvh lg:min-h-[90dvh] lg:max-w-[33%] lg:justify-between 2xl:max-w-[calc(20%-0.75rem)]'>
+<header class='mb-20 flex min-h-60 flex-col gap-6 lg:fixed lg:mb-0 lg:max-h-[calc(100dvh-var(--fluid-page-py))] lg:min-h-[min(90dvh,calc(100dvh-var(--fluid-page-py)))] lg:max-w-[33%] lg:justify-between lg:overflow-y-auto 2xl:max-w-[calc(20%-0.75rem)]'>
 	<div class='flex w-full flex-col gap-4'>
 		<h1 class='titles-4xl [background-image:var(--title-radial-gradient)] bg-clip-text leading-tight font-extrabold tracking-tight text-transparent lg:leading-12'>
 			{name}

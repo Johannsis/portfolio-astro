@@ -10,7 +10,7 @@ const { companyName, description, period, position, stack, url } = Astro.props;
 
 <article
 	class:list={[
-		'group flex grow flex-col gap-3 rounded-2xl border border-transparent p-4 transition-all duration-500 ease-out md:flex-row md:gap-12 lg:p-6',
+		'group flex grow flex-col gap-3 rounded-2xl border border-transparent p-[var(--fluid-card-p)] transition-all duration-500 ease-out md:flex-row md:gap-12',
 		'lg:group-hover/list:scale-[0.98] lg:group-hover/list:opacity-50',
 		'lg:hover:scale-105! lg:hover:opacity-100!',
 		'lg:hover:glassmorphism-background lg:hover:shadow-2xl',

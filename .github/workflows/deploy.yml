@@ -22,7 +22,7 @@ jobs:
         uses: withastro/action@v6
         with:
           build-cmd: bun run astro:build
-          node-version: 24
+          node-version: 26
 
   deploy:
     needs: build
@@ -57,7 +57,7 @@ jobs:
       - name: Setup Node.js
         uses: actions/setup-node@v7
         with:
-          node-version: 24
+          node-version: 26
           registry-url: https://registry.npmjs.org
       - name: Install dependencies
         run: bun install

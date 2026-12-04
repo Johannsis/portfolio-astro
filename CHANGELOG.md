@@ -1,3 +1,16 @@
+# [1.2.0](https://github.com/Johannsis/portfolio-astro/compare/v1.1.2...v1.2.0) (2026-12-04)
+
+
+### Bug Fixes
+
+* add Open Graph image and fix JSON-LD serialization ([60f2851](https://github.com/Johannsis/portfolio-astro/commit/60f2851d3f3d8d7b414453e1a4673cc7556e2f1a))
+
+
+### Features
+
+* adopt fluid spacing and type scale ([99df72d](https://github.com/Johannsis/portfolio-astro/commit/99df72d95923a45d14ce8601bf71c01633d3b5ce))
+* improve accessibility and motion preferences ([8b9e231](https://github.com/Johannsis/portfolio-astro/commit/8b9e23109ce9d14affdbe96439563d99f374816a))
+
 ## [1.1.2](https://github.com/Johannsis/portfolio-astro/compare/v1.1.1...v1.1.2) (2026-05-15)
 
 

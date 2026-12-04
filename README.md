@@ -12,7 +12,7 @@ Live site: **[johannsis.github.io/portfolio-astro](https://johannsis.github.io/p
 | Language                  | [TypeScript 6.0.3](https://www.typescriptlang.org) (strict mode) |
 | Styling                   | [UnoCSS](https://unocss.dev) + custom CSS variables & keyframes  |
 | Linting                   | [oxlint 1.64.0](https://oxc.rs/docs/guide/usage/linter.html)     |
-| Formatting                | [oxfmt 0.49.0](https://oxc.rs/docs/guide/usage/formatter.html)   |
+| Formatting                | [oxfmt 0.81.0](https://oxc.rs/docs/guide/usage/formatter.html)   |
 | Runtime / Package Manager | [Bun 1.3.10](https://bun.sh)                                     |
 | Deployment                | GitHub Actions + GitHub Pages                                    |
 
@@ -41,7 +41,7 @@ Open `http://localhost:4321/portfolio-astro/`.
 | `bun run type-check`    | Run TypeScript checks (`tsc --noEmit`)          |
 | `bun run lint`          | Run oxlint, ESLint for Astro, and Stylelint     |
 | `bun run lint:fix`      | Run all linters with auto-fixes                 |
-| `bun run format`        | Format repository with oxfmt and Prettier       |
+| `bun run format`        | Format repository with oxfmt                    |
 | `bun run format:check`  | Check formatting without writing                |
 | `bun run prune`         | Remove `.astro`, `dist`, and `node_modules`     |
 | `bun run release`       | Run semantic-release                            |

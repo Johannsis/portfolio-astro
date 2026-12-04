@@ -1,6 +1,7 @@
 {
 	"$schema": "./node_modules/oxfmt/configuration_schema.json",
 	"arrowParens": "always",
+	"astro": true,
 	"bracketSpacing": true,
 	"endOfLine": "lf",
 	"ignorePatterns": ["dist", "node_modules", "bun.lock", "CHANGELOG.md"],

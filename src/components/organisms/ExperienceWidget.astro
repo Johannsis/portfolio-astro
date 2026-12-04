@@ -11,10 +11,10 @@ const resumeHref = `${import.meta.env.BASE_URL.replace(/\/$/u, '')}/assets/Johan
 
 <Section ariaLabel='Work experience' id='experience'>
 	<SectionTitle title='experience' />
-	<div
-		class='group/list flex grow flex-col gap-8 transition-all duration-500 ease-out'
-	>
-		{experience.map((entry) => <ExperienceCard {...entry} />)}
+	<div class='group/list flex grow flex-col gap-8 transition-all duration-500 ease-out'>
+		{experience.map((entry) => (
+			<ExperienceCard {...entry} />
+		))}
 	</div>
 	<a
 		aria-label='View Full Resume (opens PDF in new tab)'

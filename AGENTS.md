@@ -26,7 +26,7 @@ bun run lint                 # Run oxlint, ESLint for Astro, and Stylelint
 bun run lint:fix             # Auto-fix lint issues
 
 # Formatting
-bun run format               # Format all files with oxfmt + Prettier (write mode)
+bun run format               # Format all files with oxfmt (write mode)
 bun run format:check         # Check formatting without writing
 
 # Preview
@@ -48,7 +48,7 @@ bun run astro:preview        # Serve the production build locally
 | Package manager | Bun                          | ^1.3.10 |
 | Deployment      | GitHub Pages (static output) | —       |
 | Linter          | oxlint                       | ^1.64.0 |
-| Formatter       | oxfmt + Prettier             | ^0.49.0 |
+| Formatter       | oxfmt                        | ^0.81.0 |
 
 Import alias: `@jh/*` maps to `src/*`.
 
@@ -90,14 +90,14 @@ Each component lives in its own folder: `src/components/<tier>/<Name>.astro` or 
 import SomeAtom from '@jh/components/atoms/SomeAtom.astro';
 
 interface Props {
-  title: string;
+	title: string;
 }
 
 const { title } = Astro.props;
 ---
 
-<section class="flex flex-col gap-4">
-  <SomeAtom label={title} />
+<section class='flex flex-col gap-4'>
+	<SomeAtom label={title} />
 </section>
 ```
 
@@ -125,19 +125,18 @@ Use UnoCSS utility classes matching the tokens already defined in `uno.config.ts
 ---
 // ✅ Correct — reuses existing theme tokens
 ---
-<article class="rounded-2xl border p-4 transition-all duration-500 lg:hover:glassmorphism-background">
-  ...
+
+<article class='lg:hover:glassmorphism-background rounded-2xl border p-4 transition-all duration-500'>
+	...
 </article>
 
 <!-- ❌ Wrong — ad hoc color not in theme -->
-<article class="bg-[#1a1a2e]">
-  ...
-</article>
+<article class='bg-[#1a1a2e]'>...</article>
 ```
 
 ### Import Order
 
-oxfmt auto-sorts imports. Run `bun run format` to fix import order automatically.
+Imports are sorted by oxlint's Perfectionist rules. Run `bun run lint:fix` to fix import order automatically.
 
 ---
 
@@ -179,23 +178,23 @@ oxfmt auto-sorts imports. Run `bun run format` to fix import order automatically
 ---
 // src/components/atoms/Badge.astro
 interface Props {
-  class?: string;
-  label: string;
-  variant?: 'primary' | 'secondary';
+	class?: string;
+	label: string;
+	variant?: 'primary' | 'secondary';
 }
 
 const { class: className, label, variant = 'primary' } = Astro.props;
 ---
 
 <span
-  class:list={[
-    'inline-flex items-center rounded-full px-3 py-1 text-xs font-medium',
-    variant === 'primary' && 'bg-primary-90 text-primary-10',
-    variant === 'secondary' && 'bg-secondary-90 text-secondary-10',
-    className,
-  ]}
+	class:list={[
+		'inline-flex items-center rounded-full px-3 py-1 text-xs font-medium',
+		variant === 'primary' && 'bg-primary-90 text-primary-10',
+		variant === 'secondary' && 'bg-secondary-90 text-secondary-10',
+		className,
+	]}
 >
-  {label}
+	{label}
 </span>
 ```
 

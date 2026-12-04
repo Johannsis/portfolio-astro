@@ -111,9 +111,11 @@ export default defineConfig({
 		rules: 0,
 	},
 	presets: [presetWind4()],
-	rules: customRules.map(
-		([matcher, body]): StaticRule => [matcher, body, { layer: 'rules' }],
-	),
+	rules: customRules.map(([matcher, body]): StaticRule => [
+		matcher,
+		body,
+		{ layer: 'rules' },
+	]),
 	theme: {
 		colors: {
 			'aurora-amber': 'var(--aurora-amber)',

@@ -46,7 +46,9 @@ const { companyName, description, period, position, stack, url } = Astro.props;
 			{description}
 		</p>
 		<ul class='flex flex-row flex-wrap gap-2'>
-			{stack.map((tag) => <TechTag tag={tag} />)}
+			{stack.map((tag) => (
+				<TechTag tag={tag} />
+			))}
 		</ul>
 	</div>
 </article>

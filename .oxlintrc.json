@@ -127,6 +127,7 @@
 		"eslint/no-undef": "off",
 		"eslint/sort-imports": "off",
 		"eslint/sort-keys": "off",
+		"one-var": "off",
 		"import/group-exports": "off",
 		"import/no-anonymous-default-export": "off",
 		"import/no-default-export": "off",

@@ -8,5 +8,7 @@ import HeaderNavItem from './HeaderNavItem.astro';
 	aria-label='Page sections'
 	class='body-2xs hidden flex-col gap-6 uppercase lg:flex'
 >
-	{pageSections.map((section) => <HeaderNavItem sectionName={section} />)}
+	{pageSections.map((section) => (
+		<HeaderNavItem sectionName={section} />
+	))}
 </nav>

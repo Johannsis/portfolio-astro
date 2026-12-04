@@ -17,20 +17,7 @@
 				"source.fixAll": true
 			},
 			"format_on_save": "on",
-			"formatter": {
-				"external": {
-					"arguments": [
-						"prettier",
-						"--stdin-filepath",
-						"{buffer_path}",
-						"--config",
-						".prettierrc.json"
-					],
-					"command": "bunx"
-				}
-			},
-			"language_servers": ["eslint", "..."],
-			"prettier": { "allowed": true }
+			"language_servers": ["eslint", "..."]
 		}
 	},
 	"lsp": {
@@ -61,6 +48,5 @@
 				}
 			}
 		}
-	},
-	"prettier": { "allowed": false }
+	}
 }

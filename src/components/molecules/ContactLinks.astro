@@ -10,9 +10,7 @@ const { social: socialLinks } = userData;
 	aria-label='Contact links'
 	class='flex h-fit flex-row gap-5 lg:relative lg:mb-36'
 >
-	{
-		socialLinks.map(({ ariaLabel, icon, url }) => (
-			<ContactLink ariaLabel={ariaLabel} icon={icon} url={url} />
-		))
-	}
+	{socialLinks.map(({ ariaLabel, icon, url }) => (
+		<ContactLink ariaLabel={ariaLabel} icon={icon} url={url} />
+	))}
 </nav>

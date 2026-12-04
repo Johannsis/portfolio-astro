@@ -40,15 +40,15 @@ bun run astro:preview        # Serve the production build locally
 
 ## Stack
 
-| Layer           | Technology                   | Version |
-| --------------- | ---------------------------- | ------- |
-| Framework       | Astro                        | ^6.3.1  |
-| Language        | TypeScript (strict)          | ^6.0.3  |
-| Styling         | UnoCSS                       | ^66.6.8 |
-| Package manager | Bun                          | ^1.3.10 |
-| Deployment      | GitHub Pages (static output) | —       |
-| Linter          | oxlint                       | ^1.64.0 |
-| Formatter       | oxfmt                        | ^0.81.0 |
+| Layer           | Technology                   | Version  |
+| --------------- | ---------------------------- | -------- |
+| Framework       | Astro                        | ^6.3.1   |
+| Language        | TypeScript (strict)          | ^6.0.3   |
+| Styling         | UnoCSS                       | ^66.13.0 |
+| Package manager | Bun                          | ^1.3.10  |
+| Deployment      | GitHub Pages (static output) | —        |
+| Linter          | oxlint                       | ^1.64.0  |
+| Formatter       | oxfmt                        | ^0.81.0  |
 
 Import alias: `@jh/*` maps to `src/*`.
 

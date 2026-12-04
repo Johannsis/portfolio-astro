@@ -7,12 +7,6 @@ export default defineConfig({
 	devToolbar: {
 		enabled: false,
 	},
-	experimental: {
-		queuedRendering: {
-			enabled: true,
-		},
-		rustCompiler: true,
-	},
 	fonts: [
 		{
 			cssVariable: '--font-montserrat',

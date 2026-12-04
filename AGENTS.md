@@ -43,7 +43,7 @@ bun run astro:preview        # Serve the production build locally
 | Layer           | Technology                   | Version  |
 | --------------- | ---------------------------- | -------- |
 | Framework       | Astro                        | ^6.3.1   |
-| Language        | TypeScript (strict)          | ^6.0.3   |
+| Language        | TypeScript (strict)          | ~6.0.3   |
 | Styling         | UnoCSS                       | ^66.13.0 |
 | Package manager | Bun                          | ^1.3.10  |
 | Deployment      | GitHub Pages (static output) | —        |
@@ -51,6 +51,9 @@ bun run astro:preview        # Serve the production build locally
 | Formatter       | oxfmt                        | ^0.81.0  |
 
 Import alias: `@jh/*` maps to `src/*`.
+
+> TypeScript is pinned to 6.0.x until TypeScript 7.1 API support lands in Astro and
+> typescript-eslint. Dependabot ignores `>=6.1.0`; do not bump it manually.
 
 ---
 

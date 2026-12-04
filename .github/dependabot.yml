@@ -22,6 +22,12 @@ updates:
       all-dependencies:
         patterns:
           - '*'
+    ignore:
+      # Astro and typescript-eslint do not support TypeScript 6.1+/7 yet.
+      # TypeScript 7.0 has no stable API; 7.1 support is still in progress.
+      # Remove this once Astro and typescript-eslint support TypeScript 7.1.
+      - dependency-name: 'typescript'
+        versions: ['>=6.1.0']
 
   # Enable version updates for GitHub Actions
   - package-ecosystem: 'github-actions'

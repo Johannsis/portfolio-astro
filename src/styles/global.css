@@ -112,3 +112,40 @@ body {
 		transform: translate3d(-46vw, -42vh, 0) scale(0.92);
 	}
 }
+
+html {
+	scroll-padding-top: 5rem;
+}
+
+body {
+	overflow-wrap: break-word;
+}
+
+h1 {
+	text-wrap: balance;
+}
+
+p {
+	text-wrap: pretty;
+}
+
+@media (width >= 1024px) {
+	html {
+		scroll-padding-top: 1rem;
+	}
+}
+
+@media (prefers-reduced-motion: no-preference) {
+	html {
+		scroll-behavior: smooth;
+	}
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.animate-blob,
+	.animate-blob-orbit,
+	.animate-blob-slow,
+	.animate-blob-orbit-slow {
+		animation: none;
+	}
+}

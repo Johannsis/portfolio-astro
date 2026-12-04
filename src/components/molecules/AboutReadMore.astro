@@ -54,4 +54,10 @@
 			grid-template-rows: 0fr;
 		}
 	}
+
+	@media (prefers-reduced-motion: reduce) {
+		details::details-content {
+			transition: none;
+		}
+	}
 </style>

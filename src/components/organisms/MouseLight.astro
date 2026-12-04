@@ -15,7 +15,9 @@
 
 	if (
 		light instanceof HTMLElement &&
-		globalThis.matchMedia('(min-width: 1024px)').matches
+		globalThis.matchMedia('(min-width: 1024px)').matches &&
+		globalThis.matchMedia('(pointer: fine)').matches &&
+		!globalThis.matchMedia('(prefers-reduced-motion: reduce)').matches
 	) {
 		let frameId: null | number = null;
 		let lastX = -9999;

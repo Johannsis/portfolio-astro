@@ -12,6 +12,7 @@ const { ariaLabel, className = '', id } = Astro.props;
 	aria-label={ariaLabel}
 	class:list={['flex flex-col gap-4', className]}
 	id={id}
+	tabindex={id ? '-1' : undefined}
 >
 	<slot />
 </section>

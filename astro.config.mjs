@@ -13,7 +13,8 @@ export default defineConfig({
 			display: 'swap',
 			name: 'Montserrat',
 			provider: fontProviders.google(),
-			weights: [300, 400, 500, 600, 700],
+			styles: ['normal'],
+			weights: [400, 500, 600, 700, 800],
 		},
 	],
 	integrations: [

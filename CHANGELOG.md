@@ -1,3 +1,10 @@
+## [1.2.1](https://github.com/Johannsis/portfolio-astro/compare/v1.2.0...v1.2.1) (2026-12-12)
+
+
+### Bug Fixes
+
+* update astro2tsx to align emnapi with compiler-rs 0.6.0 ([3b53785](https://github.com/Johannsis/portfolio-astro/commit/3b537856d5530ad53e33824647507c1ecd405803))
+
 # [1.2.0](https://github.com/Johannsis/portfolio-astro/compare/v1.1.2...v1.2.0) (2026-12-04)
 
 

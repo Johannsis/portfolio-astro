@@ -145,6 +145,10 @@ Imports are sorted by oxlint's Perfectionist rules. Run `bun run lint:fix` to fi
 
 ## Git Workflow
 
+> **Never run `git commit` or `git push`.** All changes must stay in the working tree
+> for human review. The agent may inspect git state and run read-only git commands,
+> but creating commits, amending commits, and pushing are strictly human-only actions.
+
 1. Branch from `main`. Name branches descriptively: `feat/about-animation`, `fix/nav-scroll`.
 2. Commits are **semantic** (enforced by `.github/semantic.yml`):
    - `feat:`, `fix:`, `chore:`, `refactor:`, `docs:`, `style:`, `perf:`
